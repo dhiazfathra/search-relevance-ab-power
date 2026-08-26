@@ -1,0 +1,2 @@
+rep,base_rate,n_per_arm,n_checks,alpha,fpr_peeking
+1,0.02,100000,14,0.05,0.2174
